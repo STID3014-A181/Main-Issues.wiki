@@ -17,18 +17,18 @@ This assignment must be submitted to your team GitHub repository by using the fo
 
 1.	All images must be uploaded to your GitHub repository.
 2.	The result/output must be displayed at your GitHub wiki.
-3.	Generate ER Diagram using any suitable tools and then upload the diagram to your GitHub wiki.
+3.	Generate Entity-Relationship Diagram using any suitable tools and then upload the diagram to your GitHub wiki.
 4.	Record the explanation of the diagram and upload to YouTube. The video presentation MUST be in English (without the music) and not more than 10 minutes.  Then add the link to your GitHub wiki.
 5.	Write all references at your GitHub wiki.
 6.	To confirm the submission, paste your project wiki link as shown below:     
-https://github.com/STID3014-A181/Submission/issues/1
+https://github.com/STID3014-A181/Confirmation/issues/1
 
 
 ## EVALUATION:
 
 The marks will be given based on the:
 1.	Correctness of the results.
-2.	ER Diagram.
+2.	Entity-Relationship Diagram.
 3.	Video Presentation.
 4.	List of the references.
 
