@@ -1,0 +1,27 @@
+MatricNo	Student name	Organization	Semester	Session	Officer name	Date	Officer qualification
+254999	Ahmad	SOC	7	2018/2019	Nurul	28/11/18	Master
+254451	Aisyah	SCIMPA	7	2018/2019	Nurul	01/12/18	Master
+254662	Amirul	SMMTC	7	2018/2019	Jannah	19/12/18	Degree
+
+Total_A	Total_B	Total_C	Total_D	Total_E	Total_F	Total_G	Total_H	Grand_Total
+4	3	4	2	4	3	4	2	26
+2	4	4	3	2	4	4	4	27
+3	2	3	2	3	4	4	3	24
+
+2NF
+MatricNo	Student name	Organization	Officer name	Date	Officer qualification
+254999	Ahmad	SOC	Nurul	28/11/18	Master
+254451	Aisyah	SCIMPA	Nurul	01/12/18	Master
+254662	Amirul	SMMTC	Jannah	19/12/18	Degree
+
+Total_B	Total_C	Total_D	Total_F	Total_H	Grand_Total
+3	4	2	3	2	26
+4	4	3	4	4	27
+2	3	2	4	3	24
+
+3NF
+Total_B	Total_C	Total_D	Total_F	Total_H	Grand_Total
+3	4	2	3	2	26
+4	4	3	4	4	27
+2	3	2	4	3	24
+
